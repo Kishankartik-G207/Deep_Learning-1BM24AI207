@@ -1,0 +1,8 @@
+numpy
+matplotlib
+torch
+torchvision
+datasets
+huggingface_hub
+pillow
+scikit-learn

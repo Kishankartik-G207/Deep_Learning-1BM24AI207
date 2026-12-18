@@ -1,0 +1,8 @@
+AG News experiment output placeholder.
+
+Run:
+    python deep_learning_lab_text_rnn.py
+
+The script downloads AG News and a tokenizer, then trains a mean-pooled embedding baseline,
+a multi-kernel 1D CNN, and a multi-kernel CNN with gated convolution. Actual metrics are
+printed during execution; no experimental metrics are pre-filled here.
